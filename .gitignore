@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ChromaDB
+chroma_db/
+
+# LLM Wiki generated files
+llmwiki_bot/wiki/characters/
+llmwiki_bot/wiki/weapons/
+llmwiki_bot/wiki/concepts/
+llmwiki_bot/wiki/index.md
+llmwiki_bot/wiki/log.md
+
+# Evaluation results
+evaluate/results/*.json
+evaluate/results/*.md
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/

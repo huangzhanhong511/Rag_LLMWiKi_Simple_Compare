@@ -1,0 +1,16 @@
+# LLM Client
+ollama>=0.4.0
+
+# RAG - Vector Database
+chromadb>=0.5.0
+
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Text Processing
+markdown>=3.5.0
+
+# Utilities
+tqdm>=4.66.0
+rich>=13.0.0

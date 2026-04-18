@@ -1,0 +1,766 @@
+{
+  "pages": {
+    "Furina": {
+      "filename": "Furina",
+      "names": [
+        "芙宁娜",
+        "furina",
+        "Furina"
+      ],
+      "skills": [
+        "普通攻击·独舞之邀",
+        "独舞之邀",
+        "元素战技·孤心沙龙",
+        "孤心沙龙",
+        "元素爆发·万众狂欢",
+        "万众狂欢"
+      ],
+      "constellations": [
+        "众水的欢愉",
+        "女人皆善变",
+        "浮生万相",
+        "万般皆戏",
+        "诸般皆幻",
+        "万众的终幕"
+      ],
+      "terms": [
+        "万众狂欢",
+        "浮生万相",
+        "万般皆戏",
+        "众水的欢愉",
+        "女人皆善变",
+        "孤心沙龙",
+        "诸般皆幻",
+        "独舞之邀"
+      ],
+      "titles": [
+        "枫丹歌剧院的常客",
+        "枫丹的水之神",
+        "水之神福卡洛斯分离出的人性部分"
+      ],
+      "attributes": {
+        "element": "水",
+        "weapon": "单手剑",
+        "region": "枫丹",
+        "rarity": "★★★★★"
+      },
+      "wiki_path": "data/wiki/Furina.md"
+    },
+    "Ganyu": {
+      "filename": "Ganyu",
+      "names": [
+        "Ganyu",
+        "甘雨",
+        "ganyu"
+      ],
+      "skills": [
+        "普通攻击·流天射术",
+        "流天射术",
+        "元素战技·山泽麟迹",
+        "山泽麟迹",
+        "元素爆发·降众天华",
+        "降众天华"
+      ],
+      "constellations": [
+        "饮露",
+        "天地交泰",
+        "云行海宿",
+        "西狩",
+        "折草",
+        "履虹"
+      ],
+      "terms": [
+        "西狩",
+        "饮露",
+        "璃月七星·玉衡星",
+        "云行海宿",
+        "履虹",
+        "折草"
+      ],
+      "titles": [
+        "麒麟与人类的混血后裔",
+        "璃月七星的秘书",
+        "担心自己的工作做得不够好",
+        "仙麟座",
+        "璃月七星·玉衡星",
+        "加班到很晚",
+        "璃月最尽职的员工",
+        "璃月最勤劳的公务员之一",
+        "半人半仙兽——麒麟的后裔"
+      ],
+      "attributes": {
+        "element": "冰",
+        "weapon": "弓",
+        "region": "",
+        "rarity": "★★★★★"
+      },
+      "wiki_path": "data/wiki/Ganyu.md"
+    },
+    "Hu_Tao": {
+      "filename": "Hu_Tao",
+      "names": [
+        "胡桃",
+        "Hu_Tao",
+        "hu tao",
+        "hu_tao",
+        "hutao",
+        "Hu Tao"
+      ],
+      "skills": [
+        "普通攻击·往生秘传枪法",
+        "往生秘传枪法",
+        "蝶引来生（元素战技）",
+        "蝶引来生",
+        "安神秘法（元素爆发）",
+        "安神秘法"
+      ],
+      "constellations": [
+        "蝶闪之缘",
+        "最不安神晚宴",
+        "彼岸何处",
+        "伴君眠花",
+        "慈悲渡厄",
+        "蝶归之来"
+      ],
+      "terms": [
+        "蝶引来生",
+        "活着真好",
+        "安神秘法",
+        "彼岸何处",
+        "蝶闪之缘",
+        "蝶归之来",
+        "彼岸蝶舞",
+        "慈悲渡厄"
+      ],
+      "titles": [
+        "璃月往生堂第七十七代堂主",
+        "往生堂第七十七代堂主",
+        "蝶引之座",
+        "\"活着真好\"",
+        "往生堂"
+      ],
+      "attributes": {
+        "element": "火",
+        "weapon": "长柄武器",
+        "region": "璃月",
+        "rarity": "★★★★★"
+      },
+      "wiki_path": "data/wiki/Hu_Tao.md"
+    },
+    "Nahida": {
+      "filename": "Nahida",
+      "names": [
+        "纳西妲",
+        "nahida",
+        "Nahida"
+      ],
+      "skills": [
+        "普通攻击·行相",
+        "行相",
+        "元素战技：所闻遍计",
+        "所闻遍计",
+        "元素爆发：心景幻成",
+        "心景幻成"
+      ],
+      "constellations": [
+        "心识蕴藏之种",
+        "正等善见之根",
+        "能断施论之花",
+        "比量现行之叶",
+        "妙谛破愚之果",
+        "大辩圆成之实"
+      ],
+      "terms": [
+        "梦境",
+        "心景幻成",
+        "正等善见之根",
+        "世界树",
+        "行相",
+        "所闻遍计"
+      ],
+      "titles": [
+        "世界树孕育的新草神",
+        "须弥教令院",
+        "须弥的草之神——小吉祥草王",
+        "智慧主座"
+      ],
+      "attributes": {
+        "element": "草",
+        "weapon": "法器",
+        "region": "",
+        "rarity": "★★★★★"
+      },
+      "wiki_path": "data/wiki/Nahida.md"
+    },
+    "Raiden_Shogun": {
+      "filename": "Raiden_Shogun",
+      "names": [
+        "raidenshogun",
+        "Raiden_Shogun",
+        "Raiden Shogun",
+        "雷电将军",
+        "raiden_shogun",
+        "raiden shogun"
+      ],
+      "skills": [
+        "普通攻击·源流",
+        "源流",
+        "元素战技：神变·恶曜开眼",
+        "元素战技：神变",
+        "恶曜开眼",
+        "神变·恶曜开眼",
+        "元素爆发：奥义·梦想真说",
+        "元素爆发：奥义",
+        "梦想真说",
+        "奥义·梦想真说"
+      ],
+      "constellations": [
+        "威光断罪",
+        "斩铁断金",
+        "真影旧事",
+        "誓奉常道",
+        "殛诛恶念",
+        "愿力无尽"
+      ],
+      "terms": [
+        "梦想一刀",
+        "奥义·梦想真说",
+        "斩铁断金",
+        "梦想一心",
+        "雷电影",
+        "真影旧事",
+        "永恒",
+        "殛诛恶念",
+        "一心净土",
+        "雷罚恶曜之眼",
+        "神变·恶曜开眼"
+      ],
+      "titles": [
+        "执念会稽座",
+        "雷电影",
+        "稻妻幕府",
+        "稻妻的雷之神——巴尔泽布",
+        "稻妻幕府的最高统治者",
+        "雷之神巴尔泽布"
+      ],
+      "attributes": {
+        "element": "雷",
+        "weapon": "长柄武器",
+        "region": "稻妻幕府",
+        "rarity": "★★★★★"
+      },
+      "wiki_path": "data/wiki/Raiden_Shogun.md"
+    },
+    "Zhongli": {
+      "filename": "Zhongli",
+      "names": [
+        "zhongli",
+        "Zhongli",
+        "钟离"
+      ],
+      "skills": [
+        "普通攻击·岩雨",
+        "岩雨",
+        "元素战技：地心",
+        "地心",
+        "元素爆发：天星",
+        "天星"
+      ],
+      "constellations": [
+        "岩之华",
+        "玉璋再嵌",
+        "坤德载物",
+        "黄土厚载",
+        "天地交泰",
+        "金石共命"
+      ],
+      "terms": [
+        "黄土厚载",
+        "摩拉",
+        "玉璋护盾",
+        "岩之华",
+        "普通攻击·岩雨",
+        "地心",
+        "天星"
+      ],
+      "titles": [
+        "往生堂客卿",
+        "璃月往生堂的神秘客卿",
+        "他神名的由来",
+        "最年长的神",
+        "摩拉克斯",
+        "岩之神——摩拉克斯",
+        "岩之主座",
+        "提瓦特七位执政之一"
+      ],
+      "attributes": {
+        "element": "岩",
+        "weapon": "长柄武器",
+        "region": "璃月",
+        "rarity": "★★★★★"
+      },
+      "wiki_path": "data/wiki/Zhongli.md"
+    }
+  },
+  "inverted": {
+    "芙宁娜": [
+      "Furina"
+    ],
+    "furina": [
+      "Furina"
+    ],
+    "普通攻击·独舞之邀": [
+      "Furina"
+    ],
+    "独舞之邀": [
+      "Furina"
+    ],
+    "元素战技·孤心沙龙": [
+      "Furina"
+    ],
+    "孤心沙龙": [
+      "Furina"
+    ],
+    "元素爆发·万众狂欢": [
+      "Furina"
+    ],
+    "万众狂欢": [
+      "Furina"
+    ],
+    "众水的欢愉": [
+      "Furina"
+    ],
+    "女人皆善变": [
+      "Furina"
+    ],
+    "浮生万相": [
+      "Furina"
+    ],
+    "万般皆戏": [
+      "Furina"
+    ],
+    "诸般皆幻": [
+      "Furina"
+    ],
+    "万众的终幕": [
+      "Furina"
+    ],
+    "枫丹歌剧院的常客": [
+      "Furina"
+    ],
+    "枫丹的水之神": [
+      "Furina"
+    ],
+    "水之神福卡洛斯分离出的人性部分": [
+      "Furina"
+    ],
+    "水": [
+      "Furina"
+    ],
+    "单手剑": [
+      "Furina"
+    ],
+    "枫丹": [
+      "Furina"
+    ],
+    "★★★★★": [
+      "Furina",
+      "Ganyu",
+      "Hu_Tao",
+      "Nahida",
+      "Raiden_Shogun",
+      "Zhongli"
+    ],
+    "ganyu": [
+      "Ganyu"
+    ],
+    "甘雨": [
+      "Ganyu"
+    ],
+    "普通攻击·流天射术": [
+      "Ganyu"
+    ],
+    "流天射术": [
+      "Ganyu"
+    ],
+    "元素战技·山泽麟迹": [
+      "Ganyu"
+    ],
+    "山泽麟迹": [
+      "Ganyu"
+    ],
+    "元素爆发·降众天华": [
+      "Ganyu"
+    ],
+    "降众天华": [
+      "Ganyu"
+    ],
+    "饮露": [
+      "Ganyu"
+    ],
+    "天地交泰": [
+      "Ganyu",
+      "Zhongli"
+    ],
+    "云行海宿": [
+      "Ganyu"
+    ],
+    "西狩": [
+      "Ganyu"
+    ],
+    "折草": [
+      "Ganyu"
+    ],
+    "履虹": [
+      "Ganyu"
+    ],
+    "璃月七星·玉衡星": [
+      "Ganyu"
+    ],
+    "麒麟与人类的混血后裔": [
+      "Ganyu"
+    ],
+    "璃月七星的秘书": [
+      "Ganyu"
+    ],
+    "担心自己的工作做得不够好": [
+      "Ganyu"
+    ],
+    "仙麟座": [
+      "Ganyu"
+    ],
+    "加班到很晚": [
+      "Ganyu"
+    ],
+    "璃月最尽职的员工": [
+      "Ganyu"
+    ],
+    "璃月最勤劳的公务员之一": [
+      "Ganyu"
+    ],
+    "半人半仙兽——麒麟的后裔": [
+      "Ganyu"
+    ],
+    "冰": [
+      "Ganyu"
+    ],
+    "弓": [
+      "Ganyu"
+    ],
+    "胡桃": [
+      "Hu_Tao"
+    ],
+    "hu_tao": [
+      "Hu_Tao"
+    ],
+    "hu tao": [
+      "Hu_Tao"
+    ],
+    "hutao": [
+      "Hu_Tao"
+    ],
+    "普通攻击·往生秘传枪法": [
+      "Hu_Tao"
+    ],
+    "往生秘传枪法": [
+      "Hu_Tao"
+    ],
+    "蝶引来生（元素战技）": [
+      "Hu_Tao"
+    ],
+    "蝶引来生": [
+      "Hu_Tao"
+    ],
+    "安神秘法（元素爆发）": [
+      "Hu_Tao"
+    ],
+    "安神秘法": [
+      "Hu_Tao"
+    ],
+    "蝶闪之缘": [
+      "Hu_Tao"
+    ],
+    "最不安神晚宴": [
+      "Hu_Tao"
+    ],
+    "彼岸何处": [
+      "Hu_Tao"
+    ],
+    "伴君眠花": [
+      "Hu_Tao"
+    ],
+    "慈悲渡厄": [
+      "Hu_Tao"
+    ],
+    "蝶归之来": [
+      "Hu_Tao"
+    ],
+    "活着真好": [
+      "Hu_Tao"
+    ],
+    "彼岸蝶舞": [
+      "Hu_Tao"
+    ],
+    "璃月往生堂第七十七代堂主": [
+      "Hu_Tao"
+    ],
+    "往生堂第七十七代堂主": [
+      "Hu_Tao"
+    ],
+    "蝶引之座": [
+      "Hu_Tao"
+    ],
+    "\"活着真好\"": [
+      "Hu_Tao"
+    ],
+    "往生堂": [
+      "Hu_Tao"
+    ],
+    "火": [
+      "Hu_Tao"
+    ],
+    "长柄武器": [
+      "Hu_Tao",
+      "Raiden_Shogun",
+      "Zhongli"
+    ],
+    "璃月": [
+      "Hu_Tao",
+      "Zhongli"
+    ],
+    "纳西妲": [
+      "Nahida"
+    ],
+    "nahida": [
+      "Nahida"
+    ],
+    "普通攻击·行相": [
+      "Nahida"
+    ],
+    "行相": [
+      "Nahida"
+    ],
+    "元素战技：所闻遍计": [
+      "Nahida"
+    ],
+    "所闻遍计": [
+      "Nahida"
+    ],
+    "元素爆发：心景幻成": [
+      "Nahida"
+    ],
+    "心景幻成": [
+      "Nahida"
+    ],
+    "心识蕴藏之种": [
+      "Nahida"
+    ],
+    "正等善见之根": [
+      "Nahida"
+    ],
+    "能断施论之花": [
+      "Nahida"
+    ],
+    "比量现行之叶": [
+      "Nahida"
+    ],
+    "妙谛破愚之果": [
+      "Nahida"
+    ],
+    "大辩圆成之实": [
+      "Nahida"
+    ],
+    "梦境": [
+      "Nahida"
+    ],
+    "世界树": [
+      "Nahida"
+    ],
+    "世界树孕育的新草神": [
+      "Nahida"
+    ],
+    "须弥教令院": [
+      "Nahida"
+    ],
+    "须弥的草之神——小吉祥草王": [
+      "Nahida"
+    ],
+    "智慧主座": [
+      "Nahida"
+    ],
+    "草": [
+      "Nahida"
+    ],
+    "法器": [
+      "Nahida"
+    ],
+    "raidenshogun": [
+      "Raiden_Shogun"
+    ],
+    "raiden_shogun": [
+      "Raiden_Shogun"
+    ],
+    "raiden shogun": [
+      "Raiden_Shogun"
+    ],
+    "雷电将军": [
+      "Raiden_Shogun"
+    ],
+    "普通攻击·源流": [
+      "Raiden_Shogun"
+    ],
+    "源流": [
+      "Raiden_Shogun"
+    ],
+    "元素战技：神变·恶曜开眼": [
+      "Raiden_Shogun"
+    ],
+    "元素战技：神变": [
+      "Raiden_Shogun"
+    ],
+    "恶曜开眼": [
+      "Raiden_Shogun"
+    ],
+    "神变·恶曜开眼": [
+      "Raiden_Shogun"
+    ],
+    "元素爆发：奥义·梦想真说": [
+      "Raiden_Shogun"
+    ],
+    "元素爆发：奥义": [
+      "Raiden_Shogun"
+    ],
+    "梦想真说": [
+      "Raiden_Shogun"
+    ],
+    "奥义·梦想真说": [
+      "Raiden_Shogun"
+    ],
+    "威光断罪": [
+      "Raiden_Shogun"
+    ],
+    "斩铁断金": [
+      "Raiden_Shogun"
+    ],
+    "真影旧事": [
+      "Raiden_Shogun"
+    ],
+    "誓奉常道": [
+      "Raiden_Shogun"
+    ],
+    "殛诛恶念": [
+      "Raiden_Shogun"
+    ],
+    "愿力无尽": [
+      "Raiden_Shogun"
+    ],
+    "梦想一刀": [
+      "Raiden_Shogun"
+    ],
+    "梦想一心": [
+      "Raiden_Shogun"
+    ],
+    "雷电影": [
+      "Raiden_Shogun"
+    ],
+    "永恒": [
+      "Raiden_Shogun"
+    ],
+    "一心净土": [
+      "Raiden_Shogun"
+    ],
+    "雷罚恶曜之眼": [
+      "Raiden_Shogun"
+    ],
+    "执念会稽座": [
+      "Raiden_Shogun"
+    ],
+    "稻妻幕府": [
+      "Raiden_Shogun"
+    ],
+    "稻妻的雷之神——巴尔泽布": [
+      "Raiden_Shogun"
+    ],
+    "稻妻幕府的最高统治者": [
+      "Raiden_Shogun"
+    ],
+    "雷之神巴尔泽布": [
+      "Raiden_Shogun"
+    ],
+    "雷": [
+      "Raiden_Shogun"
+    ],
+    "zhongli": [
+      "Zhongli"
+    ],
+    "钟离": [
+      "Zhongli"
+    ],
+    "普通攻击·岩雨": [
+      "Zhongli"
+    ],
+    "岩雨": [
+      "Zhongli"
+    ],
+    "元素战技：地心": [
+      "Zhongli"
+    ],
+    "地心": [
+      "Zhongli"
+    ],
+    "元素爆发：天星": [
+      "Zhongli"
+    ],
+    "天星": [
+      "Zhongli"
+    ],
+    "岩之华": [
+      "Zhongli"
+    ],
+    "玉璋再嵌": [
+      "Zhongli"
+    ],
+    "坤德载物": [
+      "Zhongli"
+    ],
+    "黄土厚载": [
+      "Zhongli"
+    ],
+    "金石共命": [
+      "Zhongli"
+    ],
+    "摩拉": [
+      "Zhongli"
+    ],
+    "玉璋护盾": [
+      "Zhongli"
+    ],
+    "往生堂客卿": [
+      "Zhongli"
+    ],
+    "璃月往生堂的神秘客卿": [
+      "Zhongli"
+    ],
+    "他神名的由来": [
+      "Zhongli"
+    ],
+    "最年长的神": [
+      "Zhongli"
+    ],
+    "摩拉克斯": [
+      "Zhongli"
+    ],
+    "岩之神——摩拉克斯": [
+      "Zhongli"
+    ],
+    "岩之主座": [
+      "Zhongli"
+    ],
+    "提瓦特七位执政之一": [
+      "Zhongli"
+    ],
+    "岩": [
+      "Zhongli"
+    ]
+  }
+}

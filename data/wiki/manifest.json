@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Furina",
+    "wiki_path": "data/wiki/Furina.md",
+    "length": 1327
+  },
+  {
+    "name": "Ganyu",
+    "wiki_path": "data/wiki/Ganyu.md",
+    "length": 1549
+  },
+  {
+    "name": "Hu_Tao",
+    "wiki_path": "data/wiki/Hu_Tao.md",
+    "length": 1509
+  },
+  {
+    "name": "Nahida",
+    "wiki_path": "data/wiki/Nahida.md",
+    "length": 1632
+  },
+  {
+    "name": "Raiden_Shogun",
+    "wiki_path": "data/wiki/Raiden_Shogun.md",
+    "length": 1404
+  },
+  {
+    "name": "Zhongli",
+    "wiki_path": "data/wiki/Zhongli.md",
+    "length": 1504
+  }
+]

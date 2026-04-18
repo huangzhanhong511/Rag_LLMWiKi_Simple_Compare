@@ -1,0 +1,38 @@
+[
+  {
+    "name_en": "Hu_Tao",
+    "name_cn": "胡桃",
+    "filepath": "data/raw/characters/Hu_Tao.md",
+    "length": 617
+  },
+  {
+    "name_en": "Raiden_Shogun",
+    "name_cn": "雷电将军",
+    "filepath": "data/raw/characters/Raiden_Shogun.md",
+    "length": 621
+  },
+  {
+    "name_en": "Zhongli",
+    "name_cn": "钟离",
+    "filepath": "data/raw/characters/Zhongli.md",
+    "length": 606
+  },
+  {
+    "name_en": "Ganyu",
+    "name_cn": "甘雨",
+    "filepath": "data/raw/characters/Ganyu.md",
+    "length": 621
+  },
+  {
+    "name_en": "Nahida",
+    "name_cn": "纳西妲",
+    "filepath": "data/raw/characters/Nahida.md",
+    "length": 622
+  },
+  {
+    "name_en": "Furina",
+    "name_cn": "芙宁娜",
+    "filepath": "data/raw/characters/Furina.md",
+    "length": 573
+  }
+]
